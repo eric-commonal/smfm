@@ -173,7 +173,7 @@
 
 .smfm-hero__content {
   flex: 1 1 0%;
-  max-width: 640px;
+  max-width: none;
   min-width: 0;
 }
 
@@ -188,6 +188,7 @@
   color: var(--smfm-mint) !important;
   margin: 0 0 16px !important;
   text-align: left !important;
+  max-width: 90% !important;
 }
 
 .smfm-hero__text,
@@ -270,6 +271,8 @@
     text-align: left;
   }
   .smfm-hero { --smfm-hero-title: 40px; }
+  .smfm-hero__title,
+  .body-content .smfm-hero__title { max-width: 100% !important; }
   .smfm-hero__content { max-width: 100%; }
   .smfm-hero__media { flex-basis: auto; max-width: 220px; order: -1; }
 }
