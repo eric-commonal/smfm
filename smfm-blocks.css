@@ -169,6 +169,9 @@
   align-items: center;
   justify-content: center;
   gap: var(--smfm-gap-hero);
+max-width: 1170px;
+   padding-left: 15px;
+  padding-right: 15px;
 }
 
 .smfm-hero__content {
