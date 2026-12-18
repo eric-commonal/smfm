@@ -3,11 +3,6 @@
    --------------------------------------------------------------------------
    Requires smfm-tokens.css (loaded first).
 
-   NAMING: every selector is namespaced `smfm-` so nothing collides with
-   Novi's theme or its Bootstrap base. The vocabulary deliberately mirrors the
-   Drupal component system on test-smfm.pantheonsite.io so one mental model
-   covers both properties:
-
      Drupal                        SMFM Novi
      ---------------------------   --------------------------------
      .component--cta               .smfm-cta
@@ -23,15 +18,6 @@
      .component--quote             .smfm-quote
      .btn--primary / --secondary   .smfm-btn--primary / --secondary
 
-   Drupal's own class names (.btn, .component, .card-single, .cta-content)
-   are too generic to reuse directly here — .btn in particular is load-bearing
-   across Novi's checkout and profile pages.
-
-   FULL-BLEED CONTRACT: any element carrying `smfm-bleed` is positioned by the
-   head-code script, which sets inline margin-left / margin-right / width.
-   Never declare margin-left, margin-right or width on those elements in this
-   file, and never override the inline values. Content re-centers via the
-   inner `.smfm-wrap`.
    ========================================================================== */
 
 /* ---- Shared inner wrapper ------------------------------------------------ */
@@ -897,7 +883,10 @@ max-width: 1170px;
 }
 /* Adds purple bar above H1 on templates that don't have it: Products and Member Compass. */
 .body-content.c-body-content__products::before,
-.body-content.c-body-content__member-compass::before {
+.body-content.c-body-content__member-compass::before,
+.body-content.c-body-content__events::before,
+.body-content.c-body-content__coding-tips::before,
+.body-content.c-body-content__coding-white-papers::before {
   content: '';
   display: block;
   height: 120px;
