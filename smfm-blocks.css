@@ -853,21 +853,17 @@ max-width: 1170px;
 }
 
 /* ==========================================================================
-   INTERIOR PAGE: Membership Information (/membership-information)
-   Scoped to this page's body class so event pages, which share Novi's
-   .section .background markup, are unaffected.
+   INTERIOR PAGES
    ========================================================================== */
 
 /* Header bar: Novi's 225px navy band becomes a slim purple one. */
-.c-body-content__membership-information .section .background {
+.body-content > div[class="section"] > .background {
   height: 120px !important;
   min-height: 120px !important;
   background-color: var(--smfm-purple) !important;
 }
 
-/* Sidebar "Already a Member?" box: lavender, rounded, dark purple text.
-   Novi paints the widget, its h5 and its .content separately, so all three
-   are set here. */
+/* Sidebar box: lavender, rounded, dark purple text. */
 .register-container .step-1 .widget,
 .register-container .step-1 .widget h5,
 .register-container .step-1 .widget .content {
@@ -887,12 +883,24 @@ max-width: 1170px;
   color: var(--smfm-purple) !important;
 }
 
-/* Teal button with purple label. The sitewide primary is purple, which
-   would disappear on a purple box and looks off on lavender. */
+/* Teal button with purple label. The sitewide primary is purple. */
 .register-container .step-1 .widget .btn,
 .register-container .step-1 .widget .btn:link,
 .register-container .step-1 .widget .btn:visited {
   background: var(--smfm-teal) !important;
   color: var(--smfm-purple) !important;
   border-color: transparent !important;
+}
+/* Hides duplicate H2 on Blog pages */
+.body-content .header-ribbon .c-article-list__subtitle {
+  display: none !important;
+}
+/* Adds purple bar above H1 on templates that don't have it: Products and Member Compass. */
+.body-content.c-body-content__products::before,
+.body-content.c-body-content__member-compass::before {
+  content: '';
+  display: block;
+  height: 120px;
+  margin-bottom: 30px;
+  background: var(--smfm-purple);
 }
