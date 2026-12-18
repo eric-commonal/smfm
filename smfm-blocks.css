@@ -79,7 +79,40 @@
   cursor: pointer;
   transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
+.smfm-btn {
+  display: inline-block;
+  box-sizing: border-box;
+  font-family: var(--smfm-font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  padding: 12px 24px;
+  border-radius: var(--smfm-radius-btn);
+  border: 1px solid transparent;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
 
+/* NEW: typography needs the same !important + .body-content chain as the
+   colours below. Without it, Novi's theme font (Barlow) wins on link buttons. */
+.smfm-btn,
+.smfm-btn:link,
+.smfm-btn:visited,
+.smfm-btn:hover,
+.smfm-btn:focus,
+.body-content .smfm-btn,
+.body-content .smfm-btn:link,
+.body-content .smfm-btn:visited,
+.body-content .smfm-btn:hover,
+.body-content .smfm-btn:focus {
+  font-family: var(--smfm-font-body) !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+}
+
+/* Every colour declaration below carries !important ... (unchanged) */
 /* Every colour declaration below carries !important and repeats the
    .body-content chain. Novi's theme forces its own link colour inside page
    content and beats a plain .smfm-btn--secondary rule on specificity — on
