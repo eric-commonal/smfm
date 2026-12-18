@@ -851,3 +851,48 @@ max-width: 1170px;
 .body-content .smfm-on-dark .smfm-btn--secondary:hover {
   color: var(--smfm-purple) !important;
 }
+
+/* ==========================================================================
+   INTERIOR PAGE: Membership Information (/membership-information)
+   Scoped to this page's body class so event pages, which share Novi's
+   .section .background markup, are unaffected.
+   ========================================================================== */
+
+/* Header bar: Novi's 225px navy band becomes a slim purple one. */
+.c-body-content__membership-information .section .background {
+  height: 120px !important;
+  min-height: 120px !important;
+  background-color: var(--smfm-purple) !important;
+}
+
+/* Sidebar "Already a Member?" box: lavender, rounded, dark purple text.
+   Novi paints the widget, its h5 and its .content separately, so all three
+   are set here. */
+.register-container .step-1 .widget,
+.register-container .step-1 .widget h5,
+.register-container .step-1 .widget .content {
+  background: var(--smfm-lavender-tint) !important;
+  color: var(--smfm-purple) !important;
+}
+.register-container .step-1 .widget {
+  border: 1px solid #E3DAF4 !important;
+  border-radius: var(--smfm-radius) !important;
+  overflow: hidden !important;
+  box-shadow: var(--smfm-shadow) !important;
+}
+.register-container .step-1 .widget h5 {
+  border-bottom: 1px solid rgba(40, 9, 77, 0.2) !important;
+}
+.register-container .step-1 .widget .content p {
+  color: var(--smfm-purple) !important;
+}
+
+/* Teal button with purple label. The sitewide primary is purple, which
+   would disappear on a purple box and looks off on lavender. */
+.register-container .step-1 .widget .btn,
+.register-container .step-1 .widget .btn:link,
+.register-container .step-1 .widget .btn:visited {
+  background: var(--smfm-teal) !important;
+  color: var(--smfm-purple) !important;
+  border-color: transparent !important;
+}
